@@ -36,6 +36,13 @@ jobs:
           python-version: "3.13"
       - name: Testar
         run: python -m unittest
+      - name: Testar a senha do Gmail
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          GMAIL_USUARIO: ${{ secrets.GMAIL_USUARIO }}
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          EMAIL_DESTINO: ${{ secrets.EMAIL_DESTINO }}
+        run: python -m vacina.principal --testar-gmail
       - name: Preparar e enviar
         env:
           GMAIL_USUARIO: ${{ secrets.GMAIL_USUARIO }}

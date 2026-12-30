@@ -162,12 +162,22 @@ def executar(hoje, historico, forcar=False, enviar=correio.enviar, arquivo_site=
 def main():
     opcoes = argparse.ArgumentParser(description="Vacina Diária")
     opcoes.add_argument("--previa", action="store_true", help="gera previa.html, sem enviar")
+    opcoes.add_argument("--testar-gmail", action="store_true",
+                        help="testa a senha do Gmail, sem enviar")
     opcoes.add_argument("--forcar", action="store_true", help="envia mesmo se já enviou hoje")
     opcoes.add_argument("--data", type=date.fromisoformat, help="simula outra data (só na prévia)")
     args = opcoes.parse_args()
     if args.data and not args.previa:
         opcoes.error("--data só funciona junto com --previa")
     carregar_env(os.path.join(RAIZ, ".env"))
+    if args.testar_gmail:
+        try:
+            correio.testar_acesso()
+        except correio.ErroEnvio as erro:
+            print(f"ERRO: {erro}", file=sys.stderr)
+            return 1
+        print("O Gmail aceitou a senha. Nada foi enviado.")
+        return 0
     hoje = args.data or datetime.now(SAO_PAULO).date()
     historico = Historico(os.path.join(RAIZ, "dados", "historico.json"))
     if args.previa:

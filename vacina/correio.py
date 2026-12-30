@@ -129,22 +129,37 @@ def montar(e):
     return assunto, pagina, "\n".join(t).strip()
 
 
+def testar_acesso():
+    """Entra no Gmail e sai, sem enviar nada."""
+    _com_gmail(lambda servidor: servidor.noop())
+
+
 def enviar(assunto, html, texto, tentativas=3, espera=10):
+    m = EmailMessage()
+    m["Subject"] = assunto
+    m.set_content(texto)
+    m.add_alternative(html, subtype="html")
+
+    def mandar(servidor):
+        if "To" not in m:
+            m["From"], m["To"] = os.environ["GMAIL_USUARIO"], os.environ["EMAIL_DESTINO"]
+        servidor.send_message(m)
+    _com_gmail(mandar, tentativas, espera)
+
+
+def _com_gmail(acao, tentativas=3, espera=10):
     faltam = [v for v in ("GMAIL_USUARIO", "GMAIL_SENHA_APP", "EMAIL_DESTINO")
               if not os.environ.get(v)]
     if faltam:
         raise ErroEnvio("variáveis de ambiente faltando: " + ", ".join(faltam))
     usuario = os.environ["GMAIL_USUARIO"]
-    m = EmailMessage()
-    m["Subject"], m["From"], m["To"] = assunto, usuario, os.environ["EMAIL_DESTINO"]
-    m.set_content(texto)
-    m.add_alternative(html, subtype="html")
     for n in range(1, tentativas + 1):
         try:
             with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30,
                                   context=ssl.create_default_context()) as servidor:
-                servidor.login(usuario, os.environ["GMAIL_SENHA_APP"].replace(" ", ""))
-                servidor.send_message(m)
+                # O Google mostra a senha com espaços, às vezes especiais; split() tira todos.
+                servidor.login(usuario, "".join(os.environ["GMAIL_SENHA_APP"].split()))
+                acao(servidor)
             return
         except smtplib.SMTPAuthenticationError as erro:
             # Insistir com senha errada pode bloquear a conta.

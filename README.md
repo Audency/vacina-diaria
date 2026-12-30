@@ -9,6 +9,7 @@ Prepara e envia por e-mail um resumo diário sobre epidemiologia de vacinas.
 | Rodar os testes (sem internet) | `python3 -m unittest` |
 | Ver uma prévia, sem enviar | `python3 -m vacina.principal --previa` |
 | Ver a prévia de um domingo | `python3 -m vacina.principal --previa --data 2027-01-03` |
+| Testar a senha do Gmail, sem enviar | `python3 -m vacina.principal --testar-gmail` |
 | Enviar de verdade | `python3 -m vacina.principal` |
 
 Custo: zero. Não é preciso instalar nada além do Python 3.9 ou mais novo.

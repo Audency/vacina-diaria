@@ -132,6 +132,12 @@ class Envio(Base):
         principal.executar(QUARTA, self.historico)
         self.assertEqual(self.servidor.send_message.call_count, 1)
 
+    def test_testar_acesso_entra_mas_nao_envia(self):
+        os.environ["GMAIL_SENHA_APP"] = "ab\u00a0cd ef\n"
+        correio.testar_acesso()
+        self.servidor.login.assert_called_once_with("a@example.com", "abcdef")
+        self.servidor.send_message.assert_not_called()
+
     def test_variavel_faltando(self):
         del os.environ["GMAIL_SENHA_APP"]
         with self.assertRaises(correio.ErroEnvio):
