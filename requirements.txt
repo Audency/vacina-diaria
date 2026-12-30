@@ -1,0 +1,2 @@
+# Opcional: só para o resumo por IA (pago, desligado por padrão)
+anthropic>=2,<3

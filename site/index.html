@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://eutils.ncbi.nlm.nih.gov; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0b5c55">
+<title>Vacina Diária</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icones/192.png">
+<link rel="apple-touch-icon" href="icones/180.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header><a href="#hoje" class="marca">Vacina Diária</a><span id="exemplo" hidden>Dados de exemplo</span></header>
+<main id="tela" tabindex="-1"><p>Carregando…</p></main>
+<nav aria-label="Principal">
+  <a href="#hoje">Hoje</a><a href="#biblioteca">Biblioteca</a><a href="#progresso">Progresso</a>
+</nav>
+<div id="recado" role="status"></div>
+<noscript>Este app precisa de JavaScript.</noscript>
+<script src="app.js"></script>
+</body>
+</html>

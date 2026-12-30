@@ -1,0 +1,53 @@
+[
+ {
+  "data": "2026-12-30",
+  "avisos": [],
+  "tipo": "dia",
+  "conceito": {
+   "id": "teste-negativo",
+   "titulo": "Desenho teste-negativo",
+   "texto": "Pessoas com sintomas parecidos procuram atendimento e são testadas. Quem testa positivo é caso; quem testa negativo é controle. Compara-se a chance de estar vacinado nos dois grupos. Efetividade = (1 − razão de chances ajustada) × 100.",
+   "pergunta": "Que viés esse desenho reduz, e por que ele não some por completo?",
+   "resposta": "Reduz o viés por busca de atendimento, porque casos e controles procuraram o serviço e foram testados. Pode sobrar confundimento e viés de seleção, por exemplo se a vacinação e a gravidade influenciam quem é testado."
+  },
+  "artigo": {
+   "pmid": "43239572",
+   "doi": "10.3390/vaccines14121087",
+   "titulo": "Influenza Vaccine Effectiveness Among Adults Aged ≥65 Years in Guangzhou, China, 2021-2023: A Test-Negative Case-Control Study.",
+   "autores": [
+    "Zheng Z",
+    "Wang W",
+    "Jiang Y",
+    "Lin X",
+    "Tang L",
+    "Wang W"
+   ],
+   "mais_autores": true,
+   "revista": "Vaccines",
+   "ano": "2026",
+   "pmcid": "PMC13910571",
+   "preprint": false,
+   "preocupacao": false,
+   "classico": false,
+   "retratado": false,
+   "leitura": "Lido: só o resumo (abstract)",
+   "desenho": "Caso-controle teste-negativo",
+   "vies": "viés de seleção, se a vacinação e a gravidade influenciam quem é testado, e confundimento.",
+   "resultado": "The adjusted VE against laboratory-confirmed influenza was 40.29% (95% CI: 16.93-57.64%)."
+  },
+  "noticias": [
+   {
+    "titulo": "Covid-19: Ministério da Saúde alerta para importância da vacinação antes das festas de fim de ano",
+    "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/covid-19-ministerio-da-saude-alerta-para-importancia-da-vacinacao-antes-das-festas-de-fim-de-ano",
+    "fonte": "Ministério da Saúde",
+    "data": "2026-12-24"
+   },
+   {
+    "titulo": "Update to COVID-19 vaccine composition",
+    "link": "https://www.who.int/news/item/23-12-2026-update-to-covid-19-vaccine-composition",
+    "fonte": "OMS",
+    "data": "2026-12-23"
+   }
+  ]
+ }
+]

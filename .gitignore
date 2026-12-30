@@ -1,0 +1,13 @@
+# Segredos: nunca vão para o Git
+.env
+.env.*
+!.env.exemplo
+
+# Arquivos gerados
+.venv/
+__pycache__/
+previa.html
+.DS_Store
+
+# Dados de exemplo do app
+site/dados/exemplo.json

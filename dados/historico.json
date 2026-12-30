@@ -1,0 +1,15 @@
+[
+  {
+    "data": "2026-12-30",
+    "noticias": [
+      "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/covid-19-ministerio-da-saude-alerta-para-importancia-da-vacinacao-antes-das-festas-de-fim-de-ano",
+      "https://www.who.int/news/item/23-12-2026-update-to-covid-19-vaccine-composition"
+    ],
+    "conceito": "teste-negativo",
+    "artigo": {
+      "pmid": "43239572",
+      "doi": "10.3390/vaccines14121087",
+      "titulo": "Influenza Vaccine Effectiveness Among Adults Aged ≥65 Years in Guangzhou, China, 2021-2023: A Test-Negative Case-Control Study."
+    }
+  }
+]
