@@ -1,5 +1,56 @@
 [
  {
+  "data": "2026-12-31",
+  "avisos": [],
+  "tipo": "dia",
+  "conceito": {
+   "id": "sccs",
+   "titulo": "Série autocontrolada de casos",
+   "texto": "Só entram pessoas que tiveram o evento. Compara-se a taxa do evento na janela de risco após a vacina com a taxa em outros períodos da mesma pessoa. Fatores que não mudam no período, como sexo e genética, ficam controlados.",
+   "pergunta": "Por que é um problema se o evento muda a chance de a pessoa se vacinar depois?",
+   "resposta": "Porque o método padrão supõe que o evento não altera a exposição posterior. Se quem adoece adia a vacina, a comparação fica distorcida. Há extensões e períodos pré-exposição para lidar com isso."
+  },
+  "artigo": {
+   "pmid": "43222711",
+   "doi": "10.7326/ANNALS-26-02683",
+   "titulo": "Respiratory Syncytial Virus Vaccine Effectiveness Against Respiratory Syncytial Virus-Associated Emergency Department Encounters and Hospitalizations During Two Respiratory Syncytial Virus Seasons Among Adults Aged 60 Years and Older in the United States, October 2023 to March 2025 : A Test-Negative Design Analysis.",
+   "autores": [
+    "Najdowski M",
+    "Link-Gelles R",
+    "Mitchell PK",
+    "Watts JA",
+    "Ong TC",
+    "Ball SW"
+   ],
+   "mais_autores": true,
+   "revista": "Annals of internal medicine",
+   "ano": "2026",
+   "pmcid": "",
+   "preprint": false,
+   "preocupacao": false,
+   "classico": false,
+   "retratado": false,
+   "leitura": "Lido: só o resumo (abstract)",
+   "desenho": "Caso-controle teste-negativo",
+   "vies": "viés de seleção, se a vacinação e a gravidade influenciam quem é testado, e confundimento.",
+   "resultado": "Among 101 671 ED encounters and 83 760 hospitalized encounters with RLI from October 2023 to March 2024 or October 2024 to March 2025, VE was 60% (95% CI, 55% to 64%; median time since vaccination, 300 days [IQR, 84 to 415 days]) against RSV-associated ED encounters, 61% (CI, 56% to 66%; 299 days [IQR, 88 to 416 days]) against RSV-associated hospitalization, and 70% (CI, 58% to 79%; 297 days [IQR, 87 to 415 days]) against RSV-associated critical illness."
+  },
+  "noticias": [
+   {
+    "titulo": "Covid-19: crianças e idosos concentram 74% das hospitalizações e Ministério da Saúde reforça importância da vacinação",
+    "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/covid-19-criancas-e-idosos-concentram-74-das-hospitalizacoes-e-ministerio-da-saude-reforca-importancia-da-vacinacao",
+    "fonte": "Ministério da Saúde",
+    "data": "2026-12-31"
+   },
+   {
+    "titulo": "Ministério da Saúde reforça prevenção contra dengue diante do período de sazonalidade das arboviroses",
+    "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-reforca-prevencao-contra-dengue-diante-do-periodo-de-sazonalidade-das-arboviroses",
+    "fonte": "Ministério da Saúde",
+    "data": "2026-12-30"
+   }
+  ]
+ },
+ {
   "data": "2026-12-30",
   "avisos": [],
   "tipo": "dia",

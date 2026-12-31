@@ -11,5 +11,18 @@
       "doi": "10.3390/vaccines14121087",
       "titulo": "Influenza Vaccine Effectiveness Among Adults Aged ≥65 Years in Guangzhou, China, 2021-2023: A Test-Negative Case-Control Study."
     }
+  },
+  {
+    "data": "2026-12-31",
+    "noticias": [
+      "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/covid-19-criancas-e-idosos-concentram-74-das-hospitalizacoes-e-ministerio-da-saude-reforca-importancia-da-vacinacao",
+      "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-reforca-prevencao-contra-dengue-diante-do-periodo-de-sazonalidade-das-arboviroses"
+    ],
+    "conceito": "sccs",
+    "artigo": {
+      "pmid": "43222711",
+      "doi": "10.7326/ANNALS-26-02683",
+      "titulo": "Respiratory Syncytial Virus Vaccine Effectiveness Against Respiratory Syncytial Virus-Associated Emergency Department Encounters and Hospitalizations During Two Respiratory Syncytial Virus Seasons Among Adults Aged 60 Years and Older in the United States, October 2023 to March 2025 : A Test-Negative Design Analysis."
+    }
   }
 ]
