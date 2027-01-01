@@ -24,5 +24,15 @@
       "doi": "10.7326/ANNALS-26-02683",
       "titulo": "Respiratory Syncytial Virus Vaccine Effectiveness Against Respiratory Syncytial Virus-Associated Emergency Department Encounters and Hospitalizations During Two Respiratory Syncytial Virus Seasons Among Adults Aged 60 Years and Older in the United States, October 2023 to March 2025 : A Test-Negative Design Analysis."
     }
+  },
+  {
+    "data": "2027-01-01",
+    "noticias": [],
+    "conceito": "ensaio-alvo",
+    "artigo": {
+      "pmid": "43256830",
+      "doi": "10.3346/jkms.2026.41.e329",
+      "titulo": "Interim Estimates of Influenza Vaccine Effectiveness Among Adults in the Republic of Korea During the 2025-2026 Season Dominated by Antigenically Drifted A(H3N2) Subclade K Viruses."
+    }
   }
 ]

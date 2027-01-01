@@ -1,5 +1,43 @@
 [
  {
+  "data": "2027-01-01",
+  "avisos": [],
+  "tipo": "dia",
+  "conceito": {
+   "id": "ensaio-alvo",
+   "titulo": "Emulação de ensaio-alvo",
+   "texto": "Antes de analisar dados observacionais, descreve-se o ensaio que se gostaria de fazer: elegibilidade, estratégias, alocação, início do seguimento, desfecho, contraste causal e análise. Depois, imita-se cada parte com os dados disponíveis.",
+   "pergunta": "Quais três momentos devem coincidir no tempo zero?",
+   "resposta": "O cumprimento da elegibilidade, a atribuição da estratégia e o início do seguimento. Isso evita, por exemplo, o viés de tempo imortal."
+  },
+  "artigo": {
+   "pmid": "43256830",
+   "doi": "10.3346/jkms.2026.41.e329",
+   "titulo": "Interim Estimates of Influenza Vaccine Effectiveness Among Adults in the Republic of Korea During the 2025-2026 Season Dominated by Antigenically Drifted A(H3N2) Subclade K Viruses.",
+   "autores": [
+    "Choi YJ",
+    "Lee J",
+    "Song JY",
+    "Wie SH",
+    "Lee J",
+    "Lee JS"
+   ],
+   "mais_autores": true,
+   "revista": "Journal of Korean medical science",
+   "ano": "2026",
+   "pmcid": "PMC13926963",
+   "preprint": false,
+   "preocupacao": false,
+   "classico": false,
+   "retratado": false,
+   "leitura": "Lido: só o resumo (abstract)",
+   "desenho": "Caso-controle teste-negativo",
+   "vies": "viés de seleção, se a vacinação e a gravidade influenciam quem é testado, e confundimento.",
+   "resultado": "The overall adjusted vaccine effectiveness was -15.7% (95% confidence interval [CI], -42.5 to 6.1)."
+  },
+  "noticias": []
+ },
+ {
   "data": "2026-12-31",
   "avisos": [],
   "tipo": "dia",
