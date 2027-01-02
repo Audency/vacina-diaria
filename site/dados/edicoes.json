@@ -1,5 +1,43 @@
 [
  {
+  "data": "2027-01-02",
+  "avisos": [],
+  "tipo": "dia",
+  "conceito": {
+   "id": "tempo-imortal",
+   "titulo": "Viés de tempo imortal",
+   "texto": "Acontece quando um período em que o desfecho não poderia ocorrer, por definição, é atribuído ao grupo errado. Exemplo: contar como tempo vacinado os dias que a pessoa precisou sobreviver sem evento até receber a dose.",
+   "pergunta": "Em que direção esse erro costuma distorcer a efetividade da vacina?",
+   "resposta": "Costuma inflar o benefício, porque soma ao grupo vacinado um tempo garantidamente sem evento. Tratar a vacinação como exposição que muda no tempo ajuda a corrigir."
+  },
+  "artigo": {
+   "pmid": "43261230",
+   "doi": "10.1136/bmjph-2026-005728",
+   "titulo": "Effectiveness of maternal RSVpreF vaccination during pregnancy against infant hospitalisation for RSV-associated lower respiratory tract disease during two RSV seasons in Argentina (BERNI study): multicentre test-negative design study.",
+   "autores": [
+    "Rearte A",
+    "Di Nunzio L",
+    "Olszevicki S",
+    "Fell DB",
+    "Fan R",
+    "Rearte R"
+   ],
+   "mais_autores": true,
+   "revista": "BMJ public health",
+   "ano": "2026",
+   "pmcid": "PMC13925923",
+   "preprint": false,
+   "preocupacao": false,
+   "classico": false,
+   "retratado": false,
+   "leitura": "Lido: só o resumo (abstract)",
+   "desenho": "Caso-controle teste-negativo",
+   "vies": "viés de seleção, se a vacinação e a gravidade influenciam quem é testado, e confundimento.",
+   "resultado": "From birth to ≤90 days, VE against all RSV-LRTD and severe RSV-LRTD was 75.5% (95% CI 64.6 to 83.1) and 82.1% (95% CI 67.0 to 90.3), respectively."
+  },
+  "noticias": []
+ },
+ {
   "data": "2027-01-01",
   "avisos": [],
   "tipo": "dia",
